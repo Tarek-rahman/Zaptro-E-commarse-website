@@ -1,16 +1,18 @@
-# React + Vite
+# 1. Project overview : 
+Mini E-commerce Website - this website has built using React.js, featuring product browsing, search, categories, and a shopping cart.
+Implemented React Router for navigation and reusable components for a smooth and user-friendly experience.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## 2. Technologies :
+React, Tailwind
 
-Currently, two official plugins are available:
+## 3. Main feature :
+Sopping
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 4. Dependencies : 
+npm, vsCode, git
+## 5. Local machine : 
+it will run through live link
 
-## React Compiler
+## 6. Live link: 
+[websiteLink](https://zaptro-e-commarse.netlify.app/)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
